@@ -7,11 +7,11 @@ All properties that accept tags will open a tag picker dialog when clicking the 
 ** Counter Tags
 
 | Tag      | Description                       | Example   |
-| {c_elapsed}        | Seconds elapsed since loaded   | 50
-| {c_0_100_2_st}     | 0 to 100 in 2s, then stop   | 50
-| {c_0_100_2_rp}     | 0 to 100 in 2s, then repeat   | 50
-| {c_0_100_2_rv}     | 0 to 100 in 2s, then reverse   | 50
-| {c_0_100_2_rv_2}   | As above with 2s start delay   | 50
+| {c_elapsed}        | Seconds elapsed since loaded   | 50  |
+| {c_0_100_2_st}     | 0 to 100 in 2s, then stop   | 50  |
+| {c_0_100_2_rp}     | 0 to 100 in 2s, then repeat   | 50  |
+| {c_0_100_2_rv}     | 0 to 100 in 2s, then reverse   | 50  |
+| {c_0_100_2_rv_2}   | As above with 2s start delay   | 50  |
 
 ** Date Tags
 
