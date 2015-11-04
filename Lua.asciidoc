@@ -88,15 +88,13 @@ In that example, the concatenation will occur regardless of the conditional outc
    
    
 ===== Lua Script Files =====
-From PhotoMaker 3.4.0 onwards, you can now create Lua script files within your watch!
-
-The script file is saved in your BeautifulWatches/scripts folder and will have the same Id as your watch, e.g. watch "watches/u3.xml" would create "scripts/u3.txt"
+The script file is saved in your PhotoMaker/effects/xxx folder where xxx would relate to your effect: u1, u2, u3, etc
 
 You can edit the script file with any code editor on your phone, PC or Mac. You can see Lua errors and use print() statements for debugging using a Lua text editor like http://www.lua.org/demo.html[this].
 
-Or edit direct in PhotoMaker: click on watch properties (icon opposite Undo), then click Script. This will also show Lua errors.
+Or edit direct in PhotoMaker: click on photo properties (icon opposite Undo), then click Script. This will also show Lua errors.
 
-Your script file is executed each time your watch is initialized. You can also restart your script by hitting the back button when you are in edit mode.
+Your script file is executed each time your photo effect is initialized. You can also restart your script by hitting the back button when you are in edit mode.
 
 The script files can include any of the following :
   * **Custom variables** - e.g. below for number, string or color examples :
@@ -107,7 +105,7 @@ The script files can include any of the following :
   
 Whilst there is no strict naming convention for variables, please **prefix all variables that you wish to expose to PhotoMaker layers with var_** so that PhotoMaker knows to interpret these using Lua, e.g. var_mynumber
 
-  * **Custom Functions** - e.g. below for a calculator watch :
+  * **Custom Functions** - e.g. below for a calculator photo :
 
     function click_button (digit)
         if digit == '=' then
@@ -123,13 +121,13 @@ Whilst there is no strict naming convention for variables, please **prefix all v
         var_calc_display = string.len(calc_formula) >= 1 and calc_formula or '0'
     end
 
-  * **Code to run at startup** - e.g. below for a calculator watch :
+  * **Code to run at startup** - e.g. below for a calculator photo :
 
     click_button (0)
     
 ===== Run Lua from Tap Actions =====
 
-From PhotoMaker 4.4 onwards, you can execute Lua scripts by tapping any watch layer! Just click a layer, hit Tap Action -> Run Script and enter the script required.
+From PhotoMaker 4.4 onwards, you can execute Lua scripts by tapping any photo layer! Just click a layer, hit Tap Action -> Run Script and enter the script required.
 
 You are recommended to keep Tap Action scripts shorter e.g. by running functions in the main script file, as Tap Action scripts are stored in the XML file and not the separate script file.
 
@@ -151,30 +149,18 @@ So that PhotoMaker updates the layers that use these custom variables each milli
 
 If you only need second updates instead of millisecond updates, please use //on_second(..)// and prefix variables with **var_s_**
 
-===== Run Lua Function When Watch Turns Bright / Dim =====
-
-The following example will animate a tweens.radius property to change when the watch turns bright / dim - this code goes in your script file :
-
-    function on_display_bright()
-           pm_schedule { action='tween', tween='radius', from=115, to=100, duration=0.9, easing=outQuad }
-    end
-
-    function on_display_not_bright()
-           pm_schedule { action='tween', tween='radius', to=115, duration=0.9, easing=outQuad }
-    end
-
 ===== Scheduling Animations / Functions =====
 
-You can schedule animations or functions from PhotoMaker events, e.g. watch turning bright/dim or tap actions. An example animation is below :
+You can schedule animations or functions from PhotoMaker events, e.g. photo loaded. An example animation is below :
     pm_schedule { action='tween', tween='rotate_sec', from=0, to=90, duration=1, easing=outQuad }
 This will start an animation on the tweens.rotate_sec property from 0 to 90. The animation will take 1s and will have an easing function of outQuad.
 
-Any properties that you animate should be used by a watch layer using the tweens table, e.g. create a second hand in PhotoMaker and set the rotation formula to tweens.rotate_sec
+Any properties that you animate should be used by a photo layer using the tweens table, e.g. create a second hand in PhotoMaker and set the rotation formula to tweens.rotate_sec
 
 If you are animating scale, you are strongly recommended to **use the Anim Scale X and Anim Scale Y properties** instead of text size or radius. This will ensure much smoother animations.
 
 The full options for PhotoMaker scheduling is shown below :
-    tween         -- name of tween variable, e.g. 'rotate_sec' would be accessed by a watch layer with tweens.rotate_sec
+    tween         -- name of tween variable, e.g. 'rotate_sec' would be accessed by a photo layer with tweens.rotate_sec
     from          -- starting property value (numeric)
     to            -- ending property value (numeric)
     duration      -- duration (s)
@@ -196,18 +182,12 @@ Chain animations together like this :
 
 PhotoMaker extends the Lua commandset. Just use the pm_action() or other functions anywhere in your script or tap actions :
 
-    pm_action('sw_start_stop')       -- start or stop the stopwatch
-    pm_action('sw_reset')            -- reset stopwatch
-    pm_action('m_update_weather')    -- update weather
-    pm_action('m_task:MyTask')       -- run Tasker task 'MyTask'
-
     pm_schedule('...')     -- schedule an animation or event (see Scheduling Animations / Functions)
     pm_unschedule_all()    -- unschedule all animations or events
     pm_vibrate(d, r)       -- vibrate for duration d (milliseconds) and repeat r times 
     pm_transition('...')   -- run a transition (see Transitions)
     pm_tag('...')          -- ONLY use for dynamic variables otherwise will break
                                 return a value of a PhotoMaker tag, e.g. pm_tag("{c"..var_myvar.."bp}")﻿
-    is_bright              -- return true if watch is bright, else false
 
 ===== Tweening Functions =====
 
@@ -245,16 +225,12 @@ You can write your own tweening function like this :
 
 ===== Transitions =====
 
-From PhotoMaker 3.6, you can run over 45 transitions when switching between screens on a watchface.
+You can run over 45 transitions when switching between screens on a photo effect.
 
     pm_transition('FoldFromRight')
 This will start a transition to the next screen.
 
-Free Transitions Watch: http://goo.gl/LBDr9j
-
 See video of all transitions here: http://goo.gl/OO60I2
-
-You should not use pm_transition for bright / dim animations - instead set the transition directly in PhotoMaker watch editor.
 
 The full list of transitions is shown below (you can add spaces if needed or use lower-case) :
   None, Random,
