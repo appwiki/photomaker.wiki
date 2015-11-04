@@ -160,6 +160,7 @@ Any properties that you animate should be used by a photo layer using the tweens
 If you are animating scale, you are strongly recommended to **use the Anim Scale X and Anim Scale Y properties** instead of text size or radius. This will ensure much smoother animations.
 
 The full options for PhotoMaker scheduling is shown below :
+
     tween         -- name of tween variable, e.g. 'rotate_sec' would be accessed by a photo layer with tweens.rotate_sec
     from          -- starting property value (numeric)
     to            -- ending property value (numeric)
