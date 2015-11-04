@@ -218,10 +218,10 @@ You can write your own tweening function like this :
         return c * math.pow(t, 2) + b
     end
     
-    -- t = time == how much time has to pass for the tweening to complete
+    -- t = time == running time. How much time has passed *right now*
     -- b = begin == starting property value
     -- c = change == ending - beginning
-    -- d = duration == running time. How much time has passed *right now*
+    -- d = duration == how much time has to pass for the tweening to complete
 
 ===== Transitions =====
 
