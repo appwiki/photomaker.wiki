@@ -187,8 +187,7 @@ PhotoMaker extends the Lua commandset. Just use the pm_action() or other functio
     pm_unschedule_all()    -- unschedule all animations or events
     pm_vibrate(d, r)       -- vibrate for duration d (milliseconds) and repeat r times 
     pm_transition('...')   -- run a transition (see Transitions)
-    pm_tag('...')          -- ONLY use for dynamic variables otherwise will break
-                                return a value of a PhotoMaker tag, e.g. pm_tag("{c"..var_myvar.."bp}")﻿
+
 
 ===== Tweening Functions =====
 
