@@ -1,3 +1,5 @@
 * [Lua](Lua)
 * [Tags](tags)
 * [PhotoMaker on Google Play](https://play.google.com/store/apps/details?id=slide.photoMaker)
+* [PhotoMaker on G+](https://plus.google.com/communities/117754812620489582956)
+* [All PhotoMaker Effects](http://www.photomaker.me)
