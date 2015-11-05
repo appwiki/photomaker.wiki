@@ -13,9 +13,9 @@ Here we are going to make a meme with a confused person who doesn't make a lot o
 3) Click the Edit icon to start editing the effect
 
 4) First of all, enter the basic info for your effect as follows : 
-- **Effect Name** Confused Woman
-- **Tags** woman,confused,meme,funny (anything you like here)
-- **Description** Here is a confused looking woman. You can replace with your own face if you are confused!
+- **Effect Name**: Confused Woman
+- **Tags**: woman,confused,meme,funny (anything you like here)
+- **Description**:  Here is a confused looking woman. You can replace with your own face if you are confused!
 
 5) Click on the mini thumbnail on the left just above the word Effect Name - this will select the user photo layer which was added for you by default. This is the layer that we can place our own example photo but the user can change it later!
 
