@@ -6,4 +6,5 @@ Here we are going to make a meme with a confused person who doesn't make a lot o
 
 1. Download the following file to your phone.
 
-<img src="https://s3.amazonaws.com/photomaker/wiki/confused_woman.jpg?extension=.jpg&name=confused_woman.jpg" alt="confused_woman.jpg" width="200">
+
+![confused woman](https://s3.amazonaws.com/photomaker/wiki/confused_woman.jpg)
