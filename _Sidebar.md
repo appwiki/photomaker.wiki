@@ -1,6 +1,8 @@
 ## Pages
 * [Tags](tags)
 * [Lua](Lua)
+* [Tutorials & Recipes](Tutorials-&-Recipes)
+* [Create a Photo Effect](Create-a-Photo-Effect)
 
 ## Links
 * [PhotoMaker on Google Play](https://play.google.com/store/apps/details?id=slide.photoMaker)
