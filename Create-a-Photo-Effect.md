@@ -8,7 +8,7 @@ Here we are going to make a meme with a confused person who doesn't make a lot o
 
 <img src='https://s3.amazonaws.com/photomaker/wiki/confused_woman.jpg' width='200'>
 
-2) Launch PhotoMaker and hit the + icon in the top right corner to create a new effect
+2) Launch PhotoMaker and hit the hamburger icon in the top left corner -> select Create an Effect. In the next screen choose Create a New Effect.
 
 3) Click the Edit icon to start editing the effect
 
